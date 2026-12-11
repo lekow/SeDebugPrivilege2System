@@ -42,3 +42,8 @@ This project explores how that privilege can be combined with Windows process cr
 4. [Microsoft - UpdateProcThreadAttribute](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute)
 5. [Microsoft - CreateProcessW](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessw)
 6. [MITRE ATT&CK - Parent PID Spoofing (T1134.004)](https://attack.mitre.org/techniques/T1134/004/)
+
+## Acknowledgements
+As mentioned before, this project is inspired by [decoder-it/psgetsystem](https://github.com/decoder-it/psgetsystem).
+
+> If you believe this repository misrepresents, improperly credits, or otherwise treats the original authors' work unfairly, please contact me. I appreciate feedback and will gladly address any attribution or licensing concerns.
